@@ -206,6 +206,16 @@ Standard interface for token contract with multiple token classes that is also E
 ## ERC-1238 : Non-Transferrable Tokens AKA Badges ([ERC-1238](https://github.com/ethereum/EIPs/issues/1238))
 Non-transferable tokens that represent "badges".
 
+## ERC-1450 : RTA-Controlled Security Token Standard ([ERC-1450](https://github.com/ethereum/ERCs/pull/1335))
+A standard for security tokens controlled exclusively by a Registered Transfer Agent (RTA), designed for compliance with SEC regulations. Unlike general-purpose token standards, ERC-1450 disables direct transfers (`transfer()` always reverts) and requires all token movements to go through an RTA-controlled transfer request system. Features include multi-signature RTA proxy pattern, account freezing, court order execution, broker management, and fee collection. Backed by $1B+ in tokenized securities in production.
+
+#### Related to:
++ [EIP-20](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-20.md)
+
+#### Strongly related to:
++ [ERC-1400](https://github.com/ethereum/EIPs/issues/1411)
++ [ERC-3643](https://github.com/ethereum/EIPs/issues/3643)
+
 # Additional resources
 
 ## Minime Token (https://github.com/Giveth/minime)
